@@ -1,0 +1,52 @@
+
+
+
+/* ChatGPT ALiSA wallpaper */
+
+html,
+body {
+  background: #f7f1e6 !important;
+}
+
+/* 壁紙レイヤー */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+
+  background-image: url("https://raw.githubusercontent.com/kazuya78/stockroom/main/alisa_wallpaper.png");
+  background-repeat: no-repeat;
+  background-position: right bottom;
+  background-size: auto 100vh;
+}
+
+/* ChatGPT本体を壁紙より前面に */
+#__next,
+main,
+[role="main"] {
+  position: relative;
+  z-index: 1;
+}
+
+/* 背景を透明化 */
+html,
+body,
+#__next,
+main,
+[role="main"] {
+  background: transparent !important;
+}
+
+
+/* テキストを縁どりしてイラストにかかった文字を見やすくする */
+main {
+text-shadow:
+  1px 1px 0 #fff,
+  -1px 1px 0 #fff,
+  1px -1px 0 #fff,
+  -1px -1px 0 #fff;
+    
+}
+    
